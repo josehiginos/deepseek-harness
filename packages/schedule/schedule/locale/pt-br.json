@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Agendamento de tarefas",
+    "description": "Armazena tarefas de automação, executa cada uma na sessão de origem quando vence e fornece ao agente ferramentas para gerenciá-las."
+  }
+}

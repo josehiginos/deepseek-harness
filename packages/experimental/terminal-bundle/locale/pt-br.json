@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Terminais persistentes",
+    "description": "Mantém processos de shell ativos entre chamadas de ferramenta."
+  }
+}

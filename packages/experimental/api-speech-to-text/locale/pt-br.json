@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "API de transcrição de fala",
+    "description": "Fornece transcrição de fala para clientes do navegador."
+  }
+}

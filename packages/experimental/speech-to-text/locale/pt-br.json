@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Reconhecimento de fala",
+    "description": "Gerencia a transcrição de fala e seleciona um serviço de reconhecimento."
+  }
+}
